@@ -1,6 +1,6 @@
 # BTCPay Server integration reference
 
-Package version 1.0.0. Part of [MyBill](https://mybill.com.bd).
+Package version 1.0.1. Part of [MyBill](https://mybill.com.bd).
 
 ## Module contract
 
